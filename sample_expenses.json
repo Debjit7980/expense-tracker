@@ -1,0 +1,73 @@
+
+[
+    {
+        "id": 1,
+        "title": "Office Lunch",
+        "amount": 180,
+        "category": "Food",
+        "description": "Lunch at nearby restaurant"
+    },
+    {
+        "id": 2,
+        "title": "Petrol",
+        "amount": 500,
+        "category": "Transport",
+        "description": "Bike fuel"
+    },
+    {
+        "id": 3,
+        "title": "Electricity Bill",
+        "amount": 1200,
+        "category": "Utilities",
+        "description": "Monthly electricity bill"
+    },
+    {
+        "id": 4,
+        "title": "Movie Tickets",
+        "amount": 400,
+        "category": "Entertainment",
+        "description": "Weekend movie"
+    },
+    {
+        "id": 5,
+        "title": "Groceries",
+        "amount": 1500,
+        "category": "Food",
+        "description": "Monthly grocery shopping"
+    },
+    {
+        "id": 6,
+        "title": "Internet Bill",
+        "amount": 799,
+        "category": "Utilities",
+        "description": "Monthly broadband recharge"
+    },
+    {
+        "id": 7,
+        "title": "Bus Ticket",
+        "amount": 60,
+        "category": "Transport",
+        "description": "Office commute"
+    },
+    {
+        "id": 8,
+        "title": "New Shirt",
+        "amount": 900,
+        "category": "Shopping",
+        "description": "Casual shirt"
+    },
+    {
+        "id": 9,
+        "title": "Coffee",
+        "amount": 120,
+        "category": "Food",
+        "description": "Coffee with colleagues"
+    },
+    {
+        "id": 10,
+        "title": "Mobile Recharge",
+        "amount": 299,
+        "category": "Utilities",
+        "description": "Monthly mobile recharge"
+    }
+]
